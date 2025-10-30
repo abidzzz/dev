@@ -1,0 +1,3499 @@
+[
+ {
+  "Class Schedule": "Course Code",
+  "Column2": "Section",
+  "Column3": "Course Description",
+  "Column4": "No. of Credits",
+  "Column5": "Available Seats",
+  "Column6": "Registered",
+  "Column7": "Teacher",
+  "Column8": "Day\/Time\/Room"
+ },
+ {
+  "Class Schedule": "ACCT 204",
+  "Column2": 1,
+  "Column3": "Principles of Financial Accounting",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "Hussain Muhammad",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "ACCT 204",
+  "Column2": 2,
+  "Column3": "Principles of Financial Accounting",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "Hussain Muhammad",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "ACCT 205",
+  "Column2": 1,
+  "Column3": "Principles of Managerial Accounting",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "Hussain Muhammad",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "ACCT 321",
+  "Column2": 1,
+  "Column3": "Governmental and Not-For-Profit Accounting",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohammad Jamal Issa  Azzam",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "ACCT 332",
+  "Column2": 1,
+  "Column3": "Intermediate Accounting II",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohammad Jamal Issa  Azzam",
+  "Column8": "Tue  4:30PM-5:45PM ,                                                           Thu  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "ACCT 352",
+  "Column2": 1,
+  "Column3": "Taxation and Managerial Decisions",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohammad Jamal Issa  Azzam",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "ACCT 412",
+  "Column2": 1,
+  "Column3": "Auditing",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohammad Jamal Issa  Azzam",
+  "Column8": "Mon  4:30PM-5:45PM ,                                                           Wed  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "ARAB 101",
+  "Column2": 1,
+  "Column3": "Arabic Language and Culture for Non-Native Learners I",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Dina Hemdan  Antar",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "ARAB 110",
+  "Column2": 1,
+  "Column3": "Arabic Language and Culture for Native Arabic Speakers I",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Dina Hemdan  Antar",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "ARAB 110",
+  "Column2": 2,
+  "Column3": "Arabic Language and Culture for Native Arabic Speakers I",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Dina Hemdan  Antar",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "ARAB 211",
+  "Column2": 1,
+  "Column3": "Arabic for Media: Non-Native Speakers",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Dina Hemdan  Antar",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "ARCH 122",
+  "Column2": 1,
+  "Column3": "Basic Design 2",
+  "Column4": 4,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Buthayna Hasan  Eilouti",
+  "Column8": "Mon  12:00PM-3:20PM ,                                                           Wed  12:00PM-3:20PM,"
+ },
+ {
+  "Class Schedule": "ARCH 122",
+  "Column2": 2,
+  "Column3": "Basic Design 2",
+  "Column4": 4,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Inshirah Shublaq",
+  "Column8": "Mon  12:00PM-3:20PM,"
+ },
+ {
+  "Class Schedule": "ARCH 222",
+  "Column2": 1,
+  "Column3": "Architectural Design Studio 2",
+  "Column4": 4,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Fathia Milud M Elmenghawi",
+  "Column8": "Tue  1:30PM-4:50PM ,                                                           Thu  1:30PM-4:50PM,"
+ },
+ {
+  "Class Schedule": "ARCH 222",
+  "Column2": 2,
+  "Column3": "Architectural Design Studio 2",
+  "Column4": 4,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Abeer Abu Raed",
+  "Column8": "Tue  1:30PM-4:50PM ,                                                           Thu  1:30PM-4:50PM,"
+ },
+ {
+  "Class Schedule": "ARCH 232",
+  "Column2": 1,
+  "Column3": "Building Construction 2",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Liudmila Cazacova",
+  "Column8": "Tue  9:00AM-11:05AM ,                                                           Thu  9:00AM-11:05AM,"
+ },
+ {
+  "Class Schedule": "ARCH 232",
+  "Column2": 2,
+  "Column3": "Building Construction 2",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Fathia Milud M Elmenghawi",
+  "Column8": "Tue  9:00AM-11:05AM ,                                                           Thu  9:00AM-11:05AM,"
+ },
+ {
+  "Class Schedule": "ARCH 242",
+  "Column2": 1,
+  "Column3": "History & Theory of Architecture 2",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Eman Shafiq Assi",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "ARCH 322",
+  "Column2": 1,
+  "Column3": "Architectural Design Studio 4",
+  "Column4": 4,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Tawfiq Abuhantash",
+  "Column8": "Mon  1:30PM-4:50PM ,                                                           Wed  1:30PM-4:50PM,"
+ },
+ {
+  "Class Schedule": "ARCH 336",
+  "Column2": 1,
+  "Column3": "Construction Drawings",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Anis Semlali",
+  "Column8": "Tue  1:30PM-3:35PM ,                                                           Thu  1:30PM-3:35PM,"
+ },
+ {
+  "Class Schedule": "ARCH 372",
+  "Column2": 1,
+  "Column3": "Sustainable Architecture",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Liudmila Cazacova",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "ARCH 422",
+  "Column2": 1,
+  "Column3": "Architectural Design Studio 6",
+  "Column4": 4,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Eman Shafiq Assi",
+  "Column8": "Tue  1:30PM-4:50PM ,                                                           Thu  1:30PM-4:50PM,"
+ },
+ {
+  "Class Schedule": "ARCH 485",
+  "Column2": 1,
+  "Column3": "Professional Practice",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Tawfiq Abuhantash",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "ARCH 499",
+  "Column2": 1,
+  "Column3": "Special Topics in Architecture",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Buthayna Hasan  Eilouti",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "ARTT 101",
+  "Column2": 1,
+  "Column3": "History of art and design",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "ARTT 102",
+  "Column2": 1,
+  "Column3": "Art and Artificial Intelligence",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "BIOL 095",
+  "Column2": 1,
+  "Column3": "Introductory Biology",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "John Marton",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "BIOL 100",
+  "Column2": 1,
+  "Column3": "Humankind in a Biological World",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "BIOL 114",
+  "Column2": 1,
+  "Column3": "University Biology II",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Busher Idris",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "BIOL 114",
+  "Column2": 2,
+  "Column3": "University Biology II",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Busher Idris",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "BIOL 115",
+  "Column2": 1,
+  "Column3": "University Biology II Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "John Marton",
+  "Column8": "Tue  4:30PM-7:00PM,"
+ },
+ {
+  "Class Schedule": "BIOL 115",
+  "Column2": 2,
+  "Column3": "University Biology II Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "John Marton",
+  "Column8": "Wed  4:30PM-7:00PM,"
+ },
+ {
+  "Class Schedule": "BIOL 115",
+  "Column2": 3,
+  "Column3": "University Biology II Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "BIOL 115",
+  "Column2": 4,
+  "Column3": "University Biology II Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "John Marton",
+  "Column8": "Mon  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "BIOL 115",
+  "Column2": 5,
+  "Column3": "University Biology II Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "John Marton",
+  "Column8": "Tue  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "BIOL 250",
+  "Column2": 1,
+  "Column3": "Biochemistry I",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Shagufta Waseem",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "BIOL 251",
+  "Column2": 1,
+  "Column3": "Biochemistry I Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "BIOL 251",
+  "Column2": 2,
+  "Column3": "Biochemistry I Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "BIOL 270",
+  "Column2": 1,
+  "Column3": "General Genetics",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Cijo George Vazhappilly",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "BIOL 271",
+  "Column2": 1,
+  "Column3": "General Genetics Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "John Marton",
+  "Column8": "Thu  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "BIOL 271",
+  "Column2": 2,
+  "Column3": "General Genetics Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "John Marton",
+  "Column8": "Wed  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "BIOL 271",
+  "Column2": 3,
+  "Column3": "General Genetics Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "BIOL 331",
+  "Column2": 1,
+  "Column3": "Techniques in Applied and Industrial Microbiology",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Asha Caroline Cyril",
+  "Column8": "Mon  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "BIOL 331",
+  "Column2": 2,
+  "Column3": "Techniques in Applied and Industrial Microbiology",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Asha Caroline Cyril",
+  "Column8": "Thu  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "BIOL 331",
+  "Column2": 3,
+  "Column3": "Techniques in Applied and Industrial Microbiology",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "BIOL 357",
+  "Column2": 1,
+  "Column3": "Artificial Intelligence in Biotechnology",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Rawad Hodeify",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "BIOL 411",
+  "Column2": 1,
+  "Column3": "Drug Discovery, Design and Development",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Shagufta Waseem",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "BIOL 420",
+  "Column2": 1,
+  "Column3": "Molecular Biology",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Cijo George Vazhappilly",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "BIOL 421",
+  "Column2": 1,
+  "Column3": "Molecular Biology & Recombinant DNA Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "John Marton",
+  "Column8": "Thu  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "BIOL 434",
+  "Column2": 1,
+  "Column3": "Cell communication and Signal Transduction",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Rawad Hodeify",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "BIOL 436",
+  "Column2": 1,
+  "Column3": "Immunology",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Cijo George Vazhappilly",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "BIOL 440",
+  "Column2": 1,
+  "Column3": "Medical Microbiology",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Rawad Hodeify",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "BIOL 441",
+  "Column2": 1,
+  "Column3": "Medical Microbiology lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "John Marton",
+  "Column8": "Mon  4:30PM-7:00PM,"
+ },
+ {
+  "Class Schedule": "BIOL 464",
+  "Column2": 1,
+  "Column3": "Criminal Justice",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Busher Idris",
+  "Column8": "Tue  4:30PM-5:45PM ,                                                           Thu  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "BIOL 473",
+  "Column2": 1,
+  "Column3": "Bioinformatics and Computational Biology",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "BIOL 493",
+  "Column2": 1,
+  "Column3": "Research Methodology in the Biological Sciences",
+  "Column4": 2,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Asha Caroline Cyril",
+  "Column8": "Mon  4:30PM-5:20PM ,                                                           Wed  4:30PM-5:20PM,"
+ },
+ {
+  "Class Schedule": "BIOL 494",
+  "Column2": 1,
+  "Column3": "Senior Project in Cell and Molecular Biotechnology",
+  "Column4": 4,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Cijo George Vazhappilly"
+ },
+ {
+  "Class Schedule": "BIOL 495",
+  "Column2": 1,
+  "Column3": "Senior Project in Medical Biotechnology",
+  "Column4": 4,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Asha Caroline Cyril"
+ },
+ {
+  "Class Schedule": "BIOL 496",
+  "Column2": 1,
+  "Column3": "Senior Project in Forensic Biology",
+  "Column4": 4,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Busher Idris"
+ },
+ {
+  "Class Schedule": "BUAN 301",
+  "Column2": 1,
+  "Column3": "Analytics for Decision Making",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "BUAN 301",
+  "Column2": 2,
+  "Column3": "Analytics for Decision Making",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "BUAN 401",
+  "Column2": 1,
+  "Column3": "Business Data Engineering",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "BUAN 411",
+  "Column2": 1,
+  "Column3": "Business Intelligence & Big Data Analytics",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "BUSN 306",
+  "Column2": 1,
+  "Column3": "International Business",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohamed Mahdi",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "BUSN 307",
+  "Column2": 1,
+  "Column3": "Research Methodology",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Khalid Khan",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "BUSN 498",
+  "Column2": 1,
+  "Column3": "Strategic Management",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohamed Mahdi",
+  "Column8": "Tue  4:30PM-5:45PM ,                                                           Thu  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "CENG 315",
+  "Column2": 1,
+  "Column3": "Microprocessors",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Arfan Ghani",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CENG 316",
+  "Column2": 1,
+  "Column3": "Microprocessors Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Umar Adeel",
+  "Column8": "Wed  6:00PM-8:30PM,"
+ },
+ {
+  "Class Schedule": "CENG 431",
+  "Column2": 1,
+  "Column3": "Embedded System Design",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CENG 432",
+  "Column2": 1,
+  "Column3": "Embedded System Design Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Umar Adeel",
+  "Column8": "Fri  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "CENG 461",
+  "Column2": 1,
+  "Column3": "Network Security",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohammed Omari",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CENG 492",
+  "Column2": 2,
+  "Column3": "Senior Design Project I",
+  "Column4": 2,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Khaled Abdelgader Balawafi"
+ },
+ {
+  "Class Schedule": "CENG 492",
+  "Column2": 1,
+  "Column3": "Senior Design Project I",
+  "Column4": 2,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Ali Abdulnaser Alnoman"
+ },
+ {
+  "Class Schedule": "CENG 493",
+  "Column2": 2,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Khouloud Joseph Salameh"
+ },
+ {
+  "Class Schedule": "CENG 493",
+  "Column2": 1,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Mohammed Abdul Aziz Awad"
+ },
+ {
+  "Class Schedule": "CENG 493",
+  "Column2": 7,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Mohammed Omari"
+ },
+ {
+  "Class Schedule": "CENG 493",
+  "Column2": 9,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Ahmad Ismail Sakhrieh"
+ },
+ {
+  "Class Schedule": "CHEM 095",
+  "Column2": 1,
+  "Column3": "Introductory Chemistry",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Rinku Mariam Thomas",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CHEM 100",
+  "Column2": 1,
+  "Column3": "Chemistry in Everyday Life",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Rinku Mariam Thomas",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CHEM 120",
+  "Column2": 1,
+  "Column3": "Analytical Chemistry",
+  "Column4": 3,
+  "Column5": 60,
+  "Column6": 0,
+  "Column7": "Rinku Mariam Thomas",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CHEM 120",
+  "Column2": 2,
+  "Column3": "Analytical Chemistry",
+  "Column4": 3,
+  "Column5": 60,
+  "Column6": 0,
+  "Column7": "Irshad Ahmad",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CHEM 211",
+  "Column2": 1,
+  "Column3": "General Chemistry I",
+  "Column4": 3,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Irshad Ahmad",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CHEM 212",
+  "Column2": 1,
+  "Column3": "General Chemistry I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Irshad Ahmad",
+  "Column8": "Thu  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "CHEM 212",
+  "Column2": 2,
+  "Column3": "General Chemistry I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Irshad Ahmad",
+  "Column8": "Wed  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "CHEM 215",
+  "Column2": 1,
+  "Column3": "Organic Chemistry I",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Shagufta Waseem",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CHEM 216",
+  "Column2": 1,
+  "Column3": "General Organic Chemistry Lab I",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Thu  4:30PM-7:00PM,"
+ },
+ {
+  "Class Schedule": "CHEM 420",
+  "Column2": 1,
+  "Column3": "Forensic Chemistry",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Shagufta Waseem",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CHEM 421",
+  "Column2": 1,
+  "Column3": "Forensic Chemistry Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "CHEN 202",
+  "Column2": 1,
+  "Column3": "Principles of Chemical and Petroleum Engineering",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Nageswara Rao Lakkimsetty",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "CHEN 302",
+  "Column2": 1,
+  "Column3": "Computer Applications in Chemical Engineering",
+  "Column4": 1,
+  "Column5": 20,
+  "Column6": 0,
+  "Column7": "Tirumala Uday kumar Nutakki",
+  "Column8": "Wed  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "CHEN 312",
+  "Column2": 1,
+  "Column3": "Chemical Engineering Thermodynamics",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Nageswara Rao Lakkimsetty",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CHEN 351",
+  "Column2": 1,
+  "Column3": "Chemical Reaction Engineering",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Nageswara Rao Lakkimsetty",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CHEN 352",
+  "Column2": 1,
+  "Column3": "Chemical Reaction Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Sara Tasfy",
+  "Column8": "Mon  4:30PM-7:00PM,"
+ },
+ {
+  "Class Schedule": "CHEN 370",
+  "Column2": 1,
+  "Column3": "Heat and Mass Transport",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Sara Tasfy",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CHEN 372",
+  "Column2": 1,
+  "Column3": "Thermal and Fluid Sciences Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Nageswara Rao Lakkimsetty",
+  "Column8": "Tue  4:30PM-7:00PM,"
+ },
+ {
+  "Class Schedule": "CHEN 422",
+  "Column2": 1,
+  "Column3": "Chemical Engineering Laboratory II",
+  "Column4": 2,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Sara Tasfy",
+  "Column8": "Tue  4:30PM-7:00PM ,                                                           Thu  4:30PM-7:00PM,"
+ },
+ {
+  "Class Schedule": "CHEN 482",
+  "Column2": 1,
+  "Column3": "Chemical Process Dynamics & Control",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Sara Tasfy",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CHEN 492",
+  "Column2": 1,
+  "Column3": "Senior Design Project II",
+  "Column4": 3,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Sara Tasfy"
+ },
+ {
+  "Class Schedule": "CHEN 492",
+  "Column2": 2,
+  "Column3": "Senior Design Project II",
+  "Column4": 3,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Nageswara Rao Lakkimsetty"
+ },
+ {
+  "Class Schedule": "CHEN 492",
+  "Column2": 3,
+  "Column3": "Senior Design Project II",
+  "Column4": 3,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Tirumala Uday kumar Nutakki"
+ },
+ {
+  "Class Schedule": "CHEN 493",
+  "Column2": 1,
+  "Column3": "Special Topics in Chemical Engineering",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Nageswara Rao Lakkimsetty",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CIEN 212",
+  "Column2": 1,
+  "Column3": "Mechanics of Materials",
+  "Column4": 3,
+  "Column5": 30,
+  "Column6": 0,
+  "Column7": "ROZ-UD-DIN Nassar",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CIEN 212",
+  "Column2": 2,
+  "Column3": "Mechanics of Materials",
+  "Column4": 3,
+  "Column5": 30,
+  "Column6": 0,
+  "Column7": "ROZ-UD-DIN Nassar",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CIEN 251",
+  "Column2": 1,
+  "Column3": "Fluid Mechanics",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Tirumala Uday kumar Nutakki",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CIEN 261",
+  "Column2": 2,
+  "Column3": "Surveying",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Inshirah Shublaq",
+  "Column8": "Fri  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "CIEN 261",
+  "Column2": 1,
+  "Column3": "Surveying",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Nael Muwaffaq  Freiwan Al Saleh",
+  "Column8": "Tue  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "CIEN 301",
+  "Column2": 1,
+  "Column3": "Numerical Analysis",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Tirumala Uday kumar Nutakki",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "CIEN 316",
+  "Column2": 1,
+  "Column3": "Structures for Architectures 2",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Fayez Moutassem",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CIEN 321",
+  "Column2": 1,
+  "Column3": "Reinforced Concrete Design",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Fayez Moutassem",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CIEN 334",
+  "Column2": 1,
+  "Column3": "Civil Engineering Testing and Materials",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "ROZ-UD-DIN Nassar",
+  "Column8": "Wed  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "CIEN 352",
+  "Column2": 1,
+  "Column3": "Environmental Engineering",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Hamed Assaf",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "CIEN 361",
+  "Column2": 1,
+  "Column3": "Highway Engineering and Design",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Nael Muwaffaq  Freiwan Al Saleh",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CIEN 362",
+  "Column2": 1,
+  "Column3": "Transportation Engineering",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Nael Muwaffaq  Freiwan Al Saleh",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CIEN 363",
+  "Column2": 1,
+  "Column3": "Highway and Traffic Engineering Laboratory",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Nael Muwaffaq  Freiwan Al Saleh",
+  "Column8": "Mon  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "CIEN 422",
+  "Column2": 1,
+  "Column3": "Advanced Reinforced Concrete Design",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "ROZ-UD-DIN Nassar",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CIEN 491",
+  "Column2": 1,
+  "Column3": "Senior Design Project(1)",
+  "Column4": 2,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "ROZ-UD-DIN Nassar"
+ },
+ {
+  "Class Schedule": "CIEN 492",
+  "Column2": 1,
+  "Column3": "Senior Design Project(2)",
+  "Column4": 4,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "ROZ-UD-DIN Nassar"
+ },
+ {
+  "Class Schedule": "COMM 112",
+  "Column2": 1,
+  "Column3": "Introduction to Public Relations",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Hanan Abdalla Elsayed",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "COMM 113",
+  "Column2": 1,
+  "Column3": "Introduction to Digital Media",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Hanan Abdalla Elsayed",
+  "Column8": "Wed  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "COMM 213",
+  "Column2": 1,
+  "Column3": "Public Relations Writing",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Hanan Abdalla Elsayed",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "COMM 215",
+  "Column2": 1,
+  "Column3": "Feature Writing",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Hanan Abdalla Elsayed",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "COMM 223",
+  "Column2": 1,
+  "Column3": "Globalization and Media Cultures",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Sabir Haque",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "COMM 224",
+  "Column2": 1,
+  "Column3": "Visual Storytelling",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Hanan Abdalla Elsayed",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "COMM 321",
+  "Column2": 1,
+  "Column3": "Theories of Media Communication",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Suzana Djamtoska Zdravkovska",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "COMM 322",
+  "Column2": 1,
+  "Column3": "Digital Resources and Content",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Sabir Haque",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "COMM 424",
+  "Column2": 1,
+  "Column3": "Capstone: Multimedia Storytelling",
+  "Column4": 3,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Sabir Haque"
+ },
+ {
+  "Class Schedule": "COMM 427",
+  "Column2": 1,
+  "Column3": "Capstone: Public Relations Campaigns",
+  "Column4": 3,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Suzana Djamtoska Zdravkovska"
+ },
+ {
+  "Class Schedule": "COMM 492",
+  "Column2": 1,
+  "Column3": "Mass Media and Public Opinion",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Suzana Djamtoska Zdravkovska",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "CSAI 350",
+  "Column2": 1,
+  "Column3": "Introduction to Artificial Intelligence",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Khaled Abdelgader Balawafi",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CSAI 351",
+  "Column2": 1,
+  "Column3": "Data Science",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Lobna Nassar AB Nassar",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CSAI 450",
+  "Column2": 1,
+  "Column3": "Machine Learning",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Lobna Nassar AB Nassar",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "CSAI 451",
+  "Column2": 1,
+  "Column3": "Machine Learning Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Abdul Rahman  Al Muaitah",
+  "Column8": "Fri  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "CSAI 452",
+  "Column2": 1,
+  "Column3": "Natural Language Processing",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Khaled Abdelgader Balawafi",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CSAI 453",
+  "Column2": 1,
+  "Column3": "Data Visualization",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Lobna Nassar AB Nassar",
+  "Column8": "Mon  4:30PM-5:45PM ,                                                           Wed  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "CSAI 481",
+  "Column2": 1,
+  "Column3": "Computer Vision",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Ali Al Ataby",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CSAI 484",
+  "Column2": 1,
+  "Column3": "Internet of Things System",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Ali Abdulnaser Alnoman",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "CSAI 490",
+  "Column2": 1,
+  "Column3": "Professional Software Practice",
+  "Column4": 2,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohammed Abdul Aziz Awad",
+  "Column8": "Tue  10:30AM-11:20AM ,                                                           Thu  10:30AM-11:20AM,"
+ },
+ {
+  "Class Schedule": "CSCI 104",
+  "Column2": 1,
+  "Column3": "Introduction to Computing",
+  "Column4": 3,
+  "Column5": 60,
+  "Column6": 0,
+  "Column7": "Ali Abdulnaser Alnoman",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CSCI 112",
+  "Column2": 1,
+  "Column3": "Introduction to Computer Programming",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "Ali Abdulnaser Alnoman",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CSCI 112",
+  "Column2": 2,
+  "Column3": "Introduction to Computer Programming",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "Umar Adeel",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CSCI 113",
+  "Column2": 1,
+  "Column3": "Introduction to Computer Programming Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Umar Adeel",
+  "Column8": "Mon  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "CSCI 113",
+  "Column2": 2,
+  "Column3": "Introduction to Computer Programming Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Abdul Rahman  Al Muaitah",
+  "Column8": "Mon  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "CSCI 113",
+  "Column2": 3,
+  "Column3": "Introduction to Computer Programming Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Abdul Rahman  Al Muaitah",
+  "Column8": "Wed  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "CSCI 113",
+  "Column2": 4,
+  "Column3": "Introduction to Computer Programming Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Umar Adeel",
+  "Column8": "Tue  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "CSCI 113",
+  "Column2": 5,
+  "Column3": "Introduction to Computer Programming Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Abdul Rahman  Al Muaitah",
+  "Column8": "Thu  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "CSCI 114",
+  "Column2": 1,
+  "Column3": "Applied Computational Thinking",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Abdul Rahman  Al Muaitah",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CSCI 114",
+  "Column2": 2,
+  "Column3": "Applied Computational Thinking",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Abdul Rahman  Al Muaitah",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CSCI 115",
+  "Column2": 1,
+  "Column3": "Applied Computational Tools",
+  "Column4": 1,
+  "Column5": 20,
+  "Column6": 0,
+  "Column7": "Tirumala Uday kumar Nutakki",
+  "Column8": "Tue  4:30PM-7:00PM,"
+ },
+ {
+  "Class Schedule": "CSCI 211",
+  "Column2": 1,
+  "Column3": "Object - Oriented Programming",
+  "Column4": 3,
+  "Column5": 60,
+  "Column6": 0,
+  "Column7": "Mohammed Omari",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CSCI 215",
+  "Column2": 1,
+  "Column3": "Data Structures and Algorithms",
+  "Column4": 3,
+  "Column5": 60,
+  "Column6": 0,
+  "Column7": "Mohammed Abdul Aziz Awad",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CSCI 215",
+  "Column2": 2,
+  "Column3": "Data Structures and Algorithms",
+  "Column4": 3,
+  "Column5": 60,
+  "Column6": 0,
+  "Column7": "ZUBAIDAH ALHAZZA",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "CSCI 312",
+  "Column2": 1,
+  "Column3": "Operating System Fundamentals",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "ZUBAIDAH ALHAZZA",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CSCI 312",
+  "Column2": 2,
+  "Column3": "Operating System Fundamentals",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "ZUBAIDAH ALHAZZA",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "CSCI 315",
+  "Column2": 1,
+  "Column3": "Design and Analysis of Algorithms",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Khouloud Joseph Salameh",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CSCI 372",
+  "Column2": 1,
+  "Column3": "Compiler Design",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohammed Omari",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "CSCI 415",
+  "Column2": 1,
+  "Column3": "Introduction to Parallel Programming",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Khaled Abdelgader Balawafi",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "CSCI 462",
+  "Column2": 1,
+  "Column3": "Data Communications and Computer Networks",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Ali Abdulnaser Alnoman",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "CSCI 463",
+  "Column2": 1,
+  "Column3": "Data Communications and Computer Networks Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Umar Adeel",
+  "Column8": "Wed  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "CSCI 492",
+  "Column2": 1,
+  "Column3": "Senior Design Project I",
+  "Column4": 2,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Ali Abdulnaser Alnoman"
+ },
+ {
+  "Class Schedule": "CSCI 492",
+  "Column2": 2,
+  "Column3": "Senior Design Project I",
+  "Column4": 2,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Khaled Abdelgader Balawafi"
+ },
+ {
+  "Class Schedule": "CSCI 493",
+  "Column2": 1,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Mohammed Abdul Aziz Awad"
+ },
+ {
+  "Class Schedule": "CSCI 493",
+  "Column2": 10,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Beza Getu"
+ },
+ {
+  "Class Schedule": "CSCI 493",
+  "Column2": 8,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Khaled Abdelgader Balawafi"
+ },
+ {
+  "Class Schedule": "CSCI 493",
+  "Column2": 2,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Khouloud Joseph Salameh"
+ },
+ {
+  "Class Schedule": "CSCI 493",
+  "Column2": 3,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Arfan Ghani"
+ },
+ {
+  "Class Schedule": "CSCI 493",
+  "Column2": 4,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Ali Abdulnaser Alnoman"
+ },
+ {
+  "Class Schedule": "CSCI 493",
+  "Column2": 5,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Khaled Abdelgader Balawafi"
+ },
+ {
+  "Class Schedule": "CSCI 493",
+  "Column2": 6,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Lobna Nassar AB Nassar"
+ },
+ {
+  "Class Schedule": "CSCI 493",
+  "Column2": 7,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Mohammed Omari"
+ },
+ {
+  "Class Schedule": "CSCI 499",
+  "Column2": 1,
+  "Column3": "Special Topics in Computing",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Arfan Ghani",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "ECON 103",
+  "Column2": 1,
+  "Column3": "Principles of Microeconomics",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "ECON 103",
+  "Column2": 2,
+  "Column3": "Principles of Microeconomics",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "ECON 103",
+  "Column2": 3,
+  "Column3": "Principles of Microeconomics",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "ECON 103",
+  "Column2": 4,
+  "Column3": "Principles of Microeconomics",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "ECON 104",
+  "Column2": 1,
+  "Column3": "Macroeconomic Policy",
+  "Column4": 3,
+  "Column5": 50,
+  "Column6": 0,
+  "Column7": "Hussain Muhammad",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "EDUC 525",
+  "Column2": 1,
+  "Column3": "Theories and Applications of Leadership",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Walid El Jammal",
+  "Column8": "Sat  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "EDUC 545",
+  "Column2": 1,
+  "Column3": "Budgeting and Resource Management",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Sat  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "EDUC 665",
+  "Column2": 1,
+  "Column3": "Digital Leadership for Adaptive Change",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Matthew  Ames",
+  "Column8": "Sat  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "EDUC 675",
+  "Column2": 1,
+  "Column3": "Educational Policy and Community Engagement",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Sat  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "EDUC 685",
+  "Column2": 1,
+  "Column3": "Analytics for Data-Driven Leadership",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Walid El Jammal",
+  "Column8": "Sat  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "EDUC 695",
+  "Column2": 1,
+  "Column3": "Applied Research II",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "To Be Announced"
+ },
+ {
+  "Class Schedule": "EDUC 695",
+  "Column2": 2,
+  "Column3": "Applied Research II",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Walid El Jammal"
+ },
+ {
+  "Class Schedule": "EDUC 695",
+  "Column2": 3,
+  "Column3": "Applied Research II",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Kutbettin Kilic"
+ },
+ {
+  "Class Schedule": "EDUC 695",
+  "Column2": 4,
+  "Column3": "Applied Research II",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Fathia Milud M Elmenghawi"
+ },
+ {
+  "Class Schedule": "EEEN 220",
+  "Column2": 1,
+  "Column3": "Signals and Systems",
+  "Column4": 3,
+  "Column5": 20,
+  "Column6": 0,
+  "Column7": "Beza Getu",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "EEEN 221",
+  "Column2": 1,
+  "Column3": "Signals and Systems Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "EEEN 280",
+  "Column2": 1,
+  "Column3": "Electric Circuit Analysis I",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Maissa Farhat",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "EEEN 281",
+  "Column2": 1,
+  "Column3": "Electric Circuit Analysis Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Maissa Farhat",
+  "Column8": "Mon  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "EEEN 282",
+  "Column2": 1,
+  "Column3": "Electric Circuit Analysis II",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Maissa Farhat",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "EEEN 305",
+  "Column2": 1,
+  "Column3": "Electromagnetic Theory",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Beza Getu",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "EEEN 331",
+  "Column2": 1,
+  "Column3": "Digital System Design",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Hussain Abdulridha Attia Thehebawy",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "EEEN 332",
+  "Column2": 1,
+  "Column3": "Digital Systems Design Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Hussain Abdulridha Attia Thehebawy",
+  "Column8": "Tue  6:00PM-8:30PM,"
+ },
+ {
+  "Class Schedule": "EEEN 332",
+  "Column2": 2,
+  "Column3": "Digital Systems Design Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Hussain Abdulridha Attia Thehebawy",
+  "Column8": "Thu  6:00PM-8:30PM,"
+ },
+ {
+  "Class Schedule": "EEEN 332",
+  "Column2": 3,
+  "Column3": "Digital Systems Design Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Fri  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "EEEN 412",
+  "Column2": 1,
+  "Column3": "Power Systems",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Maissa Farhat",
+  "Column8": "Mon  9:00AM-10:45AM ,                                                           Wed  9:00AM-10:45AM,"
+ },
+ {
+  "Class Schedule": "EEEN 425",
+  "Column2": 1,
+  "Column3": "Smart Power Grid Systems Theory and Implementation",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Hussain Abdulridha Attia Thehebawy",
+  "Column8": "Mon  4:30PM-5:45PM ,                                                           Wed  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "EEEN 431",
+  "Column2": 1,
+  "Column3": "Digital Circuit Design",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Ali Al Ataby",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "EEEN 433",
+  "Column2": 1,
+  "Column3": "Linear Electronics II",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "EEEN 434",
+  "Column2": 1,
+  "Column3": "Linear Electronics II Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Thu  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "EEEN 437",
+  "Column2": 1,
+  "Column3": "Power Electronics",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Hussain Abdulridha Attia Thehebawy",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "EEEN 451",
+  "Column2": 1,
+  "Column3": "Control Theory",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Beza Getu",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "EEEN 452",
+  "Column2": 1,
+  "Column3": "Control Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  6:00PM-8:30PM,"
+ },
+ {
+  "Class Schedule": "EEEN 460",
+  "Column2": 1,
+  "Column3": "Communication Systems",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Beza Getu",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "EEEN 493",
+  "Column2": 3,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 5,
+  "Column6": 0,
+  "Column7": "Hussain Abdulridha Attia Thehebawy"
+ },
+ {
+  "Class Schedule": "ENGL 091",
+  "Column2": 1,
+  "Column3": "ELP 1 - Intensive Listening and Speaking",
+  "Column4": 6,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Kate Moore",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Tue  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "ENGL 092",
+  "Column2": 1,
+  "Column3": "ELP 2: Intensive Reading",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Kate Moore",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "ENGL 093",
+  "Column2": 1,
+  "Column3": "ELP 3: Intensive Writing",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Shadi Al Shidrawi",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "ENGL 094",
+  "Column2": 1,
+  "Column3": "ELP 4: Communication Skills Integration",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Gulbahor Amirova",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "ENGL 095",
+  "Column2": 1,
+  "Column3": "Academic Bridge",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Kate Moore",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM ,                                                           Fri  9:00AM-9:50AM,"
+ },
+ {
+  "Class Schedule": "ENGL 099",
+  "Column2": 1,
+  "Column3": "Foundations of College English",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Gulbahor Amirova",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "ENGL 099",
+  "Column2": 2,
+  "Column3": "Foundations of College English",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Gulbahor Amirova",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "ENGL 101",
+  "Column2": 1,
+  "Column3": "Composition",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Shadi Al Shidrawi",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "ENGL 101",
+  "Column2": 2,
+  "Column3": "Composition",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Kate Moore",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "ENGL 101",
+  "Column2": 3,
+  "Column3": "Composition",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Gulbahor Amirova",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "ENGL 101",
+  "Column2": 4,
+  "Column3": "Composition",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Liane Elisabeth Jeschull",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "ENGL 101",
+  "Column2": 5,
+  "Column3": "Composition",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Liane Elisabeth Jeschull",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "ENGL 102",
+  "Column2": 1,
+  "Column3": "Public Speaking",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Khaleda Almansoori",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "ENGL 200",
+  "Column2": 1,
+  "Column3": "Advanced Composition",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Shadi Al Shidrawi",
+  "Column8": "Mon  4:30PM-5:45PM ,                                                           Wed  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "ENGL 202",
+  "Column2": 1,
+  "Column3": "English for Workplace Communication",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Liane Elisabeth Jeschull",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "ENGL 202",
+  "Column2": 2,
+  "Column3": "English for Workplace Communication",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Liane Elisabeth Jeschull",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "ENGL 202",
+  "Column2": 3,
+  "Column3": "English for Workplace Communication",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Liane Elisabeth Jeschull",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "ENGR 107",
+  "Column2": 1,
+  "Column3": "Introduction to Engineering",
+  "Column4": 2,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Mohd Jamal Zaid",
+  "Column8": "Mon  10:30AM-11:20AM ,                                                           Wed  10:30AM-11:20AM,"
+ },
+ {
+  "Class Schedule": "ENGR 107",
+  "Column2": 2,
+  "Column3": "Introduction to Engineering",
+  "Column4": 2,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Mohd Jamal Zaid",
+  "Column8": "Tue  10:30AM-11:20AM ,                                                           Thu  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "ENGR 200",
+  "Column2": 1,
+  "Column3": "Engineering Statistics",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Mohamad Kharseh",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "ENGR 200",
+  "Column2": 2,
+  "Column3": "Engineering Statistics",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Mohammed Alnahhal",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "ENGR 210",
+  "Column2": 1,
+  "Column3": "Sustainability in Engineering",
+  "Column4": 2,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Liudmila Cazacova",
+  "Column8": "Mon  10:30AM-11:20AM ,                                                           Wed  10:30AM-11:20AM,"
+ },
+ {
+  "Class Schedule": "ENGR 450",
+  "Column2": 1,
+  "Column3": "Engineering Seminar",
+  "Column4": 1,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Ali Al Ataby",
+  "Column8": "Mon  3:00PM-3:50PM,"
+ },
+ {
+  "Class Schedule": "ENGR 500",
+  "Column2": 1,
+  "Column3": "Engineering Foundation for Graduate Students",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Ahmad Ismail Sakhrieh",
+  "Column8": "Sat  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "ENVS 102",
+  "Column2": 1,
+  "Column3": "Sustainability and Human-Environment Relations",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Irshad Ahmad",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "ENVS 102",
+  "Column2": 2,
+  "Column3": "Sustainability and Human-Environment Relations",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Saleha Abdullah Nasser Al Mardeai",
+  "Column8": "Mon  4:30PM-5:45PM ,                                                           Wed  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "ENVS 102",
+  "Column2": 3,
+  "Column3": "Sustainability and Human-Environment Relations",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Saleha Abdullah Nasser Al Mardeai",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "FNAN 300",
+  "Column2": 1,
+  "Column3": "Principles of Business Finance",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Baliira Kalyebara",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "FNAN 321",
+  "Column2": 1,
+  "Column3": "Financial Institutions",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Baliira Kalyebara",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "FNAN 331",
+  "Column2": 1,
+  "Column3": "Fundamentals of Sustainable Finance",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Haileslasie Tadele Gebremariam",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "FNAN 421",
+  "Column2": 1,
+  "Column3": "Money and Capital Markets",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Haileslasie Tadele Gebremariam",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "FNAN 431",
+  "Column2": 1,
+  "Column3": "International Financial Management",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Baliira Kalyebara",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "FNAN 444",
+  "Column2": 1,
+  "Column3": "Finance Project-Based Internship",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  6:00PM-7:15PM ,                                                           Thu  6:00PM-7:15PM,"
+ },
+ {
+  "Class Schedule": "INDS 121",
+  "Column2": 1,
+  "Column3": "Interior Design Process, Human factors and Ergonomics",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Inshirah Shublaq",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "INDS 122",
+  "Column2": 1,
+  "Column3": "Design Communication 2: Digital Media for Interiors",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Abeer Abu Raed",
+  "Column8": "Mon  9:00AM-11:05AM ,                                                           Wed  9:00AM-11:05AM,"
+ },
+ {
+  "Class Schedule": "INDS 122",
+  "Column2": 2,
+  "Column3": "Design Communication 2: Digital Media for Interiors",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Abeer Abu Raed",
+  "Column8": "Tue  9:00AM-11:05AM ,                                                           Thu  9:00AM-11:05AM,"
+ },
+ {
+  "Class Schedule": "INDS 421",
+  "Column2": 1,
+  "Column3": "Graduation Project Design",
+  "Column4": 5,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Anis Semlali",
+  "Column8": "Mon  9:00AM-1:10PM ,                                                           Wed  9:00AM-1:10PM,"
+ },
+ {
+  "Class Schedule": "INDS 422",
+  "Column2": 1,
+  "Column3": "Professional Practice II: Ethics and Project Management",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Anis Semlali",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "INDS 451",
+  "Column2": 1,
+  "Column3": "Portfolio Design",
+  "Column4": 3,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Inshirah Shublaq",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "ITEC 103",
+  "Column2": 1,
+  "Column3": "Fundamentals of Information Technology",
+  "Column4": 3,
+  "Column5": 60,
+  "Column6": 0,
+  "Column7": "Arfan Ghani",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MATH 095",
+  "Column2": 1,
+  "Column3": "Precalculus",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Saoussene Osman",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "MATH 111",
+  "Column2": 1,
+  "Column3": "Calculus with Life Sciences Applications",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Saoussene Osman",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "MATH 113",
+  "Column2": 1,
+  "Column3": "Calculus I",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Ibrahim Awadallah",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "MATH 113",
+  "Column2": 2,
+  "Column3": "Calculus I",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Ibrahim Awadallah",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "MATH 113",
+  "Column2": 3,
+  "Column3": "Calculus I",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Ibrahim Awadallah",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MATH 114",
+  "Column2": 1,
+  "Column3": "Calculus II",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Suleyman Ulusoy",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MATH 114",
+  "Column2": 2,
+  "Column3": "Calculus II",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Ibrahim Awadallah",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "MATH 114",
+  "Column2": 3,
+  "Column3": "Calculus II",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Ibrahim Awadallah",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MATH 114",
+  "Column2": 4,
+  "Column3": "Calculus II",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Suleyman Ulusoy",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "MATH 203",
+  "Column2": 1,
+  "Column3": "Linear Algebra",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Bong-Sik Kim",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "MATH 203",
+  "Column2": 2,
+  "Column3": "Linear Algebra",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Bong-Sik Kim",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "MATH 213",
+  "Column2": 1,
+  "Column3": "Calculus III",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Suleyman Ulusoy",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MATH 213",
+  "Column2": 2,
+  "Column3": "Calculus III",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Suleyman Ulusoy",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "MATH 214",
+  "Column2": 2,
+  "Column3": "Elementary Differential Equations",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Bong-Sik Kim",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "MATH 225",
+  "Column2": 1,
+  "Column3": "Discrete Mathematics",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Bong-Sik Kim",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MBFN 500",
+  "Column2": 1,
+  "Column3": "Business Graduate Foundation",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Sat  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "MBFN 514",
+  "Column2": 1,
+  "Column3": "Managerial Finance",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Baliira Kalyebara",
+  "Column8": "Sat  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "MBGN 525",
+  "Column2": 1,
+  "Column3": "Research Methods for Business",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Khalid Khan",
+  "Column8": "Sat  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "MBGN 555",
+  "Column2": 1,
+  "Column3": "MBA Investigative Thesis or Project I",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Sat  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "MBGN 556",
+  "Column2": 1,
+  "Column3": "MBA Investigative Thesis or Project II",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Haileslasie Tadele Gebremariam",
+  "Column8": "Sat  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "MBGN 556",
+  "Column2": 2,
+  "Column3": "MBA Investigative Thesis or Project II",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Tariq  Bhatti",
+  "Column8": "Sat  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "MBGN 556",
+  "Column2": 3,
+  "Column3": "MBA Investigative Thesis or Project II",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Khalid Khan"
+ },
+ {
+  "Class Schedule": "MBGN 556",
+  "Column2": 4,
+  "Column3": "MBA Investigative Thesis or Project II",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Mohamed Mahdi",
+  "Column8": "Sat  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "MBGN 556",
+  "Column2": 5,
+  "Column3": "MBA Investigative Thesis or Project II",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Vazeer Jan Begum",
+  "Column8": "Sat  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "MBMK 519",
+  "Column2": 1,
+  "Column3": "Digital Marketing",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Tariq  Bhatti",
+  "Column8": "Sat  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "MENG 212",
+  "Column2": 1,
+  "Column3": "Thermodynamics II",
+  "Column4": 3,
+  "Column5": 20,
+  "Column6": 0,
+  "Column7": "Ahmad Ismail Sakhrieh",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "MENG 221",
+  "Column2": 1,
+  "Column3": "Dynamics",
+  "Column4": 3,
+  "Column5": 20,
+  "Column6": 0,
+  "Column7": "Basem Yousef",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MENG 252",
+  "Column2": 1,
+  "Column3": "Fluid Mechanics Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Mohd Jamal Zaid",
+  "Column8": "Mon  4:30PM-7:00PM,"
+ },
+ {
+  "Class Schedule": "MENG 312",
+  "Column2": 1,
+  "Column3": "Manufacturing Processes",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Muataz  Hazza",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MENG 313",
+  "Column2": 1,
+  "Column3": "Manufacturing Processes Lab",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Mohd Jamal Zaid",
+  "Column8": "Mon  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "MENG 321",
+  "Column2": 1,
+  "Column3": "Vibration and Control",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Basem Yousef",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "MENG 361",
+  "Column2": 1,
+  "Column3": "Heat Transfer",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Khaled M. A. Hossin",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "MENG 362",
+  "Column2": 1,
+  "Column3": "Thermal Sciences Lab.",
+  "Column4": 1,
+  "Column5": 18,
+  "Column6": 0,
+  "Column7": "Mohd Jamal Zaid",
+  "Column8": "Tue  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "MENG 452",
+  "Column2": 1,
+  "Column3": "Mechanical Design II",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Basem Yousef",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "MENG 455",
+  "Column2": 1,
+  "Column3": "Finite Elements in Machine Design",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Basem Yousef",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MENG 492",
+  "Column2": 1,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Ahmad Ismail Sakhrieh"
+ },
+ {
+  "Class Schedule": "MENG 492",
+  "Column2": 2,
+  "Column3": "Senior Design Project II",
+  "Column4": 4,
+  "Column5": 4,
+  "Column6": 0,
+  "Column7": "Basem Yousef"
+ },
+ {
+  "Class Schedule": "MEPM 514",
+  "Column2": 1,
+  "Column3": "Global Projects Management",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Mohammed Alnahhal",
+  "Column8": "Sat  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "MEPM 531",
+  "Column2": 1,
+  "Column3": "Operation Research",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Mohammed Alnahhal",
+  "Column8": "Sat  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "MEPM 590",
+  "Column2": 1,
+  "Column3": "Thesis I",
+  "Column4": 3,
+  "Column5": 5,
+  "Column6": 0,
+  "Column7": "Muataz  Hazza"
+ },
+ {
+  "Class Schedule": "MEPM 591",
+  "Column2": 1,
+  "Column3": "Thesis II",
+  "Column4": 3,
+  "Column5": 5,
+  "Column6": 0,
+  "Column7": "Mohammed Alnahhal"
+ },
+ {
+  "Class Schedule": "MEPM 591",
+  "Column2": 2,
+  "Column3": "Thesis II",
+  "Column4": 3,
+  "Column5": 5,
+  "Column6": 0,
+  "Column7": "Muataz  Hazza"
+ },
+ {
+  "Class Schedule": "MEST 100",
+  "Column2": 1,
+  "Column3": "Introduction to Islam in World Culture",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MEST 100",
+  "Column2": 2,
+  "Column3": "Introduction to Islam in World Culture",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "MGHR 301",
+  "Column2": 1,
+  "Column3": "Human Resource Management",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Vazeer Jan Begum",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MGHR 403",
+  "Column2": 1,
+  "Column3": "Cross Cultural and International Human Resource Management",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Vazeer Jan Begum",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "MGHR 431",
+  "Column2": 1,
+  "Column3": "Employee Relations",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Abdelfatah Said Arman",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "MGHR 444",
+  "Column2": 1,
+  "Column3": "HRM Project Based Internship",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Khalid Khan",
+  "Column8": "Mon  6:00PM-7:15PM ,                                                           Wed  6:00PM-7:15PM,"
+ },
+ {
+  "Class Schedule": "MGHR 463",
+  "Column2": 1,
+  "Column3": "Negotiations in Organizations",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Vazeer Jan Begum",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "MGHR 464",
+  "Column2": 1,
+  "Column3": "Training and Development",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Abdelfatah Said Arman",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "MGMT 301",
+  "Column2": 1,
+  "Column3": "Principles of Management",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohamed Mahdi",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MGMT 401",
+  "Column2": 1,
+  "Column3": "Organizational Behavior",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Mohamed Mahdi",
+  "Column8": "Mon  4:30PM-5:45PM ,                                                           Wed  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "MKTG 301",
+  "Column2": 1,
+  "Column3": "Principles of Marketing",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Pranav Kumar",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "MKTG 312",
+  "Column2": 1,
+  "Column3": "Consumer Behavior",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Pranav Kumar",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "MKTG 313",
+  "Column2": 1,
+  "Column3": "Integrated Marketing Communications",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Pranav Kumar",
+  "Column8": "Tue  4:30PM-5:45PM ,                                                           Thu  4:30PM-5:45PM,"
+ },
+ {
+  "Class Schedule": "MKTG 316",
+  "Column2": 1,
+  "Column3": "Luxury Brand Management",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Tariq  Bhatti",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "MKTG 412",
+  "Column2": 1,
+  "Column3": "Marketing of Services",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "Tariq  Bhatti",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "MSRE 513",
+  "Column2": 1,
+  "Column3": "Energy Economics",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Mohamad Kharseh",
+  "Column8": "Sat  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "MSRE 515",
+  "Column2": 1,
+  "Column3": "Energy Efficiency and Management",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Khaled M. A. Hossin",
+  "Column8": "Sat  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "MSRE 521",
+  "Column2": 1,
+  "Column3": "Photovoltaics",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Mohamad Kharseh",
+  "Column8": "Sat  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "MSRE 590",
+  "Column2": 1,
+  "Column3": "Thesis I",
+  "Column4": 3,
+  "Column5": 5,
+  "Column6": 0,
+  "Column7": "Mohamad Kharseh"
+ },
+ {
+  "Class Schedule": "MSRE 590",
+  "Column2": 2,
+  "Column3": "Thesis I",
+  "Column4": 3,
+  "Column5": 5,
+  "Column6": 0,
+  "Column7": "Ahmad Ismail Sakhrieh"
+ },
+ {
+  "Class Schedule": "MSRE 591",
+  "Column2": 1,
+  "Column3": "Thesis II",
+  "Column4": 6,
+  "Column5": 6,
+  "Column6": 0,
+  "Column7": "Mohamad Kharseh"
+ },
+ {
+  "Class Schedule": "MSRE 591",
+  "Column2": 2,
+  "Column3": "Thesis II",
+  "Column4": 6,
+  "Column5": 5,
+  "Column6": 0,
+  "Column7": "Ahmad Ismail Sakhrieh"
+ },
+ {
+  "Class Schedule": "MSRE 591",
+  "Column2": 3,
+  "Column3": "Thesis II",
+  "Column4": 6,
+  "Column5": 5,
+  "Column6": 0,
+  "Column7": "Khaled M. A. Hossin"
+ },
+ {
+  "Class Schedule": "PENG 351",
+  "Column2": 1,
+  "Column3": "Reservoir Rock and Fluid Properties",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "PENG 371",
+  "Column2": 1,
+  "Column3": "Petroleum Reservoir Engineering",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "PENG 384",
+  "Column2": 1,
+  "Column3": "Petroleum Production Engineering",
+  "Column4": 3,
+  "Column5": 40,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "PHIL 100",
+  "Column2": 1,
+  "Column3": "Critical Thinking and Reasoning",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Philipp Kaspar Dorstewitz",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "PHIL 100",
+  "Column2": 2,
+  "Column3": "Critical Thinking and Reasoning",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Philipp Kaspar Dorstewitz",
+  "Column8": "Tue  9:00AM-10:15AM ,                                                           Thu  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "PHYS 095",
+  "Column2": 1,
+  "Column3": "Introductory Physics",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Muhammad Shafiq Ahmed",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "PHYS 110",
+  "Column2": 1,
+  "Column3": "University Physics I",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Muhammad Shafiq Ahmed",
+  "Column8": "Mon  9:00AM-10:15AM ,                                                           Wed  9:00AM-10:15AM,"
+ },
+ {
+  "Class Schedule": "PHYS 110",
+  "Column2": 2,
+  "Column3": "University Physics I",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Muhammad Shafiq Ahmed",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "PHYS 110",
+  "Column2": 3,
+  "Column3": "University Physics I",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "PHYS 110",
+  "Column2": 4,
+  "Column3": "University Physics I",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "PHYS 111",
+  "Column2": 1,
+  "Column3": "University Physics I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Thu  1:30PM-4:00PM,"
+ },
+ {
+  "Class Schedule": "PHYS 111",
+  "Column2": 2,
+  "Column3": "University Physics I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Wed  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "PHYS 111",
+  "Column2": 3,
+  "Column3": "University Physics I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "PHYS 111",
+  "Column2": 4,
+  "Column3": "University Physics I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Mon  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "PHYS 111",
+  "Column2": 5,
+  "Column3": "University Physics I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Thu  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "PHYS 111",
+  "Column2": 6,
+  "Column3": "University Physics I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Tue  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "PHYS 111",
+  "Column2": 7,
+  "Column3": "University Physics I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Muhammad Shafiq Ahmed",
+  "Column8": "Wed  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "PHYS 111",
+  "Column2": 8,
+  "Column3": "University Physics I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Wed  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "PHYS 111",
+  "Column2": 9,
+  "Column3": "University Physics I Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Muhammad Shafiq Ahmed",
+  "Column8": "Mon  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "PHYS 220",
+  "Column2": 2,
+  "Column3": "University Physics II",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "PHYS 220",
+  "Column2": 1,
+  "Column3": "University Physics II",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Hamid Berriche",
+  "Column8": "Tue  10:30AM-11:45AM ,                                                           Thu  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "PHYS 220",
+  "Column2": 3,
+  "Column3": "University Physics II",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Hamid Berriche",
+  "Column8": "Tue  1:30PM-2:45PM ,                                                           Thu  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "PHYS 221",
+  "Column2": 4,
+  "Column3": "University Physics II Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Wed  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "PHYS 221",
+  "Column2": 1,
+  "Column3": "University Physics II Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Wed  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "PHYS 221",
+  "Column2": 2,
+  "Column3": "University Physics II Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Thu  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "PHYS 221",
+  "Column2": 5,
+  "Column3": "University Physics II Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Tue  3:00PM-5:30PM,"
+ },
+ {
+  "Class Schedule": "PHYS 221",
+  "Column2": 3,
+  "Column3": "University Physics II Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Mon  12:00PM-2:30PM,"
+ },
+ {
+  "Class Schedule": "PHYS 221",
+  "Column2": 6,
+  "Column3": "University Physics II Lab",
+  "Column4": 1,
+  "Column5": 16,
+  "Column6": 0,
+  "Column7": "Mohamed I Abudakka",
+  "Column8": "Fri  9:00AM-11:30AM,"
+ },
+ {
+  "Class Schedule": "PHYS 222",
+  "Column2": 1,
+  "Column3": "University Physics III",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Hamid Berriche",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "PSYC 100",
+  "Column2": 1,
+  "Column3": "Introduction to Psychology",
+  "Column4": 3,
+  "Column5": 25,
+  "Column6": 0,
+  "Column7": "Paul Narh Doku",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "PSYC 100",
+  "Column2": 2,
+  "Column3": "Introduction to Psychology",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Paul Narh Doku",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "PSYC 250",
+  "Column2": 1,
+  "Column3": "Social Psychology",
+  "Column4": 3,
+  "Column5": 35,
+  "Column6": 0,
+  "Column7": "Paul Narh Doku",
+  "Column8": "Mon  3:00PM-4:15PM ,                                                           Wed  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "STAT 100",
+  "Column2": 2,
+  "Column3": "Introductory Probability and Statistics",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Saoussene Osman",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "STAT 100",
+  "Column2": 1,
+  "Column3": "Introductory Probability and Statistics",
+  "Column4": 3,
+  "Column5": 45,
+  "Column6": 0,
+  "Column7": "Saoussene Osman",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "UAES 200",
+  "Column2": 1,
+  "Column3": "Survey of United Arab Emirates Studies",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Kutbettin Kilic",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "UAES 200",
+  "Column2": 2,
+  "Column3": "Survey of United Arab Emirates Studies",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Kutbettin Kilic",
+  "Column8": "Tue  3:00PM-4:15PM ,                                                           Thu  3:00PM-4:15PM,"
+ },
+ {
+  "Class Schedule": "UNIV 100",
+  "Column2": 1,
+  "Column3": "University First-Year Transition",
+  "Column4": 1,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Matthew  Ames",
+  "Column8": "Tue  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "UNIV 100",
+  "Column2": 2,
+  "Column3": "University First-Year Transition",
+  "Column4": 1,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Matthew  Ames",
+  "Column8": "Wed  3:00PM-3:50PM,"
+ },
+ {
+  "Class Schedule": "UNIV 100",
+  "Column2": 3,
+  "Column3": "University First-Year Transition",
+  "Column4": 1,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Matthew  Ames",
+  "Column8": "Thu  4:30PM-5:20PM,"
+ },
+ {
+  "Class Schedule": "UNIV 200",
+  "Column2": 1,
+  "Column3": "Innovation, Entrepreneurship, and Sustainability",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Tahseen Anwer Arshi Mohammad Ahsan",
+  "Column8": "Mon  10:30AM-11:45AM ,                                                           Wed  10:30AM-11:45AM,"
+ },
+ {
+  "Class Schedule": "UNIV 200",
+  "Column2": 2,
+  "Column3": "Innovation, Entrepreneurship, and Sustainability",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Philipp Kaspar Dorstewitz",
+  "Column8": "Mon  12:00PM-1:15PM ,                                                           Wed  12:00PM-1:15PM,"
+ },
+ {
+  "Class Schedule": "UNIV 200",
+  "Column2": 3,
+  "Column3": "Innovation, Entrepreneurship, and Sustainability",
+  "Column4": 3,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "Philipp Kaspar Dorstewitz",
+  "Column8": "Mon  1:30PM-2:45PM ,                                                           Wed  1:30PM-2:45PM,"
+ },
+ {
+  "Class Schedule": "UPAS 100",
+  "Column2": 1,
+  "Column3": "University Preparation for Academic Success",
+  "Column4": 1,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Tue  3:00PM-3:50PM,"
+ },
+ {
+  "Class Schedule": "UPAS 100",
+  "Column2": 2,
+  "Column3": "University Preparation for Academic Success",
+  "Column4": 1,
+  "Column5": 80,
+  "Column6": 0,
+  "Column7": "To Be Announced",
+  "Column8": "Thu  10:30AM-11:20AM ,                                                           Thu  10:30AM-11:20AM,"
+ }
+]
